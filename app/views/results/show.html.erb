@@ -42,7 +42,7 @@
     <div class="result-card">
       <p class="ai-disclaimer text-center">⚠️ Ces conseils ne remplacent pas l'avis d'un pédiatre.</p>
       <div class="separator mb-3"></div>
-      <%= @result.roadmap.html_safe %>
+      <%= sanitize(@result.roadmap) %>
     </div>
 
     <!-- retour conversations -->
